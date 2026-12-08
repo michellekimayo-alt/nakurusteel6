@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Devki Steel – Fencing, Wire, Cement & Water Tanks in Kenya</title>
+<meta name="description" content="Fencing, galvanized wire, gabions, nails, Simba Cement and genuine Kentank, TopTank and Roto tanks at factory prices. Delivered across Kenya.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{--steel:#1C2733;--steel2:#263443;--zinc:#C9D1D9;--yellow:#F5C518;--concrete:#ECEAE5;--ink:#16202A;--muted:#5D6B78;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Archivo,system-ui,sans-serif;color:var(--ink);background:var(--concrete);line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+h1,h2{font-stretch:125%;font-weight:900;line-height:.98;letter-spacing:-.01em}
+h2{font-size:clamp(30px,5vw,54px);margin-bottom:14px}
+.lead{color:var(--muted);max-width:60ch;margin-bottom:32px}
+section{padding:90px 0}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:700;border:2px solid transparent;cursor:pointer;font:inherit;font-weight:700;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-y{background:var(--yellow);color:var(--ink)}
+.btn-o{border-color:currentColor}
+.btn-wa{background:#25D366;color:#fff}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:50;padding-top:env(safe-area-inset-top);transition:background .3s}
+nav.solid{background:rgba(28,39,51,.92);backdrop-filter:blur(10px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;color:#fff}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-stretch:125%;font-size:20px}
+.logo b{background:var(--yellow);color:var(--ink);width:34px;height:34px;display:grid;place-items:center;border-radius:8px}
+.links{display:flex;gap:26px;font-size:15px}
+.links a:hover{color:var(--yellow)}
+@media(max-width:860px){.links{display:none}}
+/* hero */
+.hero{position:relative;min-height:100vh;color:#fff;display:flex;align-items:flex-end;padding:140px 0 70px;overflow:hidden;background:var(--steel)}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.4s,transform 7s}
+.slides img.on{opacity:.45;transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--steel) 5%,transparent 70%)}
+.hero .wrap{position:relative;z-index:2}
+.tag{display:inline-block;color:var(--yellow);font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(46px,9vw,118px);max-width:12ch;margin-bottom:22px}
+.hero p{max-width:56ch;color:var(--zinc);font-size:18px;margin-bottom:30px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:60px;border-top:1px solid #ffffff30;padding-top:26px}
+.stats b{display:block;font-size:clamp(28px,4vw,44px);font-stretch:125%;color:var(--yellow)}
+.stats span{color:var(--zinc);font-size:14px}
+@media(max-width:700px){.stats{grid-template-columns:1fr 1fr}}
+/* marquee */
+.marq{background:var(--yellow);overflow:hidden;padding:16px 0;font-weight:800;font-stretch:125%;font-size:20px}
+.marq div{display:flex;gap:40px;white-space:nowrap;animation:m 28s linear infinite;width:max-content}
+@keyframes m{to{transform:translateX(-50%)}}
+/* cards */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.filters button{font:inherit;padding:9px 18px;border-radius:999px;border:2px solid var(--ink);background:none;cursor:pointer;font-weight:600}
+.filters button.on{background:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.card{background:#fff;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px -20px #1c273380}
+.ph{aspect-ratio:4/3;background:linear-gradient(135deg,var(--steel2),#3c4c5d);position:relative;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .ph img{transform:scale(1.07)}
+.body{padding:18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cat{font-size:13px;color:var(--muted)}
+.body h3{font-stretch:115%;font-size:20px}
+.price{font-weight:800;font-size:22px;margin-top:auto}
+.price s{color:var(--muted);font-weight:500;font-size:15px;margin-left:6px}
+.body .btn{margin-top:10px;justify-content:center;padding:11px}
+/* cement offer */
+.offer{background:var(--steel);color:#fff;border-radius:24px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;margin-top:60px}
+.offer>div{padding:44px}
+.offer img{width:100%;height:100%;object-fit:cover;min-height:280px}
+.offer .price{font-size:44px;color:var(--yellow);font-stretch:125%}
+@media(max-width:760px){.offer{grid-template-columns:1fr}}
+.dark{background:var(--steel);color:#fff}
+.dark .lead{color:var(--zinc)}
+.dark .card{background:var(--steel2);color:#fff}
+.dark .cat{color:var(--zinc)}
+.checks{display:flex;gap:26px;flex-wrap:wrap;margin-top:30px;color:var(--yellow);font-weight:700}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
+.step{border-top:4px solid var(--ink);padding-top:18px}
+.step b{font-stretch:125%;font-size:48px;color:var(--yellow);-webkit-text-stroke:1px var(--ink)}
+.step h3{margin:6px 0}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+/* about */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.split img{border-radius:24px;aspect-ratio:4/5;object-fit:cover;width:100%;background:var(--steel2)}
+@media(max-width:760px){.split{grid-template-columns:1fr}}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:40px}
+.q{background:#fff;padding:28px;border-radius:var(--r)}
+.q .st{color:#E0A800;letter-spacing:3px}
+.q p{font-size:18px;margin:10px 0}
+@media(max-width:760px){.quotes{grid-template-columns:1fr}}
+/* gallery slider */
+.gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.gal img{flex:0 0 min(78vw,440px);aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);scroll-snap-align:start;background:var(--steel2)}
+/* tools */
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.tool{background:var(--steel2);border-radius:var(--r);padding:28px}
+.tool label{display:block;font-size:14px;color:var(--zinc);margin:14px 0 6px}
+input,textarea,select{width:100%;font:inherit;padding:12px 14px;border-radius:10px;border:2px solid #ffffff20;background:#ffffff10;color:inherit}
+.out{margin-top:16px;padding:16px;border-radius:10px;background:#F5C51820;border-left:4px solid var(--yellow);min-height:56px}
+@media(max-width:760px){.tools{grid-template-columns:1fr}}
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:40px}
+.info dt{color:var(--muted);font-size:14px;margin-top:16px}
+.info dd{font-weight:700;font-size:19px}
+.contact iframe{width:100%;height:260px;border:0;border-radius:var(--r);margin-bottom:16px}
+.form input,.form textarea{background:#fff;border-color:#d5d2cb;color:var(--ink);margin-bottom:10px}
+@media(max-width:760px){.contact{grid-template-columns:1fr}}
+footer{background:var(--steel);color:var(--zinc);padding:40px 0 calc(40px + env(safe-area-inset-bottom));font-size:14px}
+/* reveal + floating */
+.rv{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+.sl{opacity:0;transform:translateX(-60px);transition:all .9s}
+.sl.in{opacity:1;transform:none}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:60;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.fab button,.fab a{width:58px;height:58px;border-radius:50%;border:0;display:grid;place-items:center;font-size:26px;cursor:pointer;box-shadow:0 10px 30px -8px #0008}
+.chat{position:fixed;right:18px;bottom:160px;width:min(360px,calc(100vw - 36px));background:#fff;border-radius:18px;z-index:61;box-shadow:0 30px 60px -20px #000a;display:none;flex-direction:column;overflow:hidden}
+.chat.open{display:flex}
+.chat header{background:var(--steel);color:#fff;padding:14px 18px;font-weight:800}
+.msgs{height:300px;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:8px;font-size:15px}
+.m{padding:10px 14px;border-radius:14px;max-width:85%}
+.bot{background:var(--concrete)}
+.me{background:var(--yellow);align-self:flex-end}
+.chat form{display:flex;border-top:1px solid #eee}
+.chat form input{border:0;border-radius:0;background:#fff;color:var(--ink)}
+.chat form button{border:0;background:var(--ink);color:#fff;padding:0 18px;font:inherit;cursor:pointer}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.sl{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav id="nav"><div class="wrap nav">
+<a href="#" class="logo"><b>D</b>DEVKI STEEL</a>
+<div class="links"><a href="#products">Products</a><a href="#tanks">Water tanks</a><a href="#how">How it works</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+<a class="btn btn-y" href="#" data-wa="Hello Devki Steel, I'd like a quote.">Get a quote</a>
+</div></nav>
+
+<header class="hero">
+<div class="slides" id="slides"></div>
+<div class="wrap">
+<span class="tag">Serving Kenya since 2008</span>
+<h1>Steel that holds your world together.</h1>
+<p>Fencing, galvanized wire, gabions, nails and genuine Kentank, TopTank and Roto water tanks — straight from the manufacturers, at prices that make sense, delivered across Kenya.</p>
+<div class="row"><a href="#products" class="btn btn-y">Browse the catalog</a><a href="#" class="btn btn-o" data-wa="Hello Devki Steel, I'd like to place an order.">Order on WhatsApp</a></div>
+<div class="stats">
+<div><b data-n="15">0</b><span>Years supplying Kenya</span></div>
+<div><b data-n="10000">0</b><span>Happy customers</span></div>
+<div><b data-n="500">0</b><span>Projects supplied</span></div>
+<div><b data-n="100" data-s="%">0</b><span>Genuine products</span></div>
+</div></div>
+</header>
+
+<div class="marq"><div id="marq"></div></div>
+
+<section id="products"><div class="wrap">
+<h2 class="rv">Everything you need to fence, build and secure.</h2>
+<p class="lead rv">From a single roll of barbed wire to a full construction site. We stock the materials contractors, farmers and home owners rely on.</p>
+<div class="filters" id="filters"></div>
+<div class="grid" id="pgrid"></div>
+<div class="offer rv">
+<div><span class="cat" style="color:var(--yellow)">Cement offer</span><h2 style="margin-top:8px">Simba Cement</h2>
+<p style="color:var(--zinc);margin-bottom:20px">Genuine Simba Cement at offer prices, delivered nationwide. Message us for today’s rate.</p>
+<div class="price">Ksh 550 <s>Ksh 680</s></div>
+<a href="#" class="btn btn-y" style="margin-top:20px" data-wa="Hello, I'd like today's price for Simba Cement.">Get cement price</a></div>
+<img data-i="2" alt="Simba Cement bags">
+</div>
+</div></section>
+
+<section id="tanks" class="dark"><div class="wrap">
+<h2 class="rv">Genuine tanks. Factory prices.</h2>
+<p class="lead rv">Authentic Kenyan-made Kentank, TopTank and Roto tanks from 1,000 to 24,000 litres. Same-day delivery within Nairobi.</p>
+<div class="grid" id="tgrid"></div>
+<div class="checks"><span>✓ Free delivery within Nairobi</span><span>✓ Genuine manufacturer products</span><span>✓ Same-day dispatch</span></div>
+</div></section>
+
+<section id="ai" class="dark" style="padding-top:0"><div class="wrap">
+<h2 class="rv">Not sure what to buy? Ask the Devki assistant.</h2>
+<p class="lead rv">Two quick calculators, plus a chat assistant in the corner of every page.</p>
+<div class="tools">
+<div class="tool rv"><h3>Tank size finder</h3>
+<label for="ppl">People in the household</label><input id="ppl" type="number" min="1" value="5">
+<label for="days">Days of storage you want</label><input id="days" type="number" min="1" value="7">
+<div class="out" id="tankOut"></div></div>
+<div class="tool rv"><h3>Fence estimator</h3>
+<label for="per">Plot perimeter (metres)</label><input id="per" type="number" min="1" value="200">
+<label for="ftype">Fence type</label><select id="ftype"><option value="25">Chain link (25 m roll)</option><option value="30">Welded mesh (30 m roll)</option><option value="250">Barbed wire, 4 strands (250 m roll)</option></select>
+<div class="out" id="fenceOut"></div></div>
+</div></div></section>
+
+<section id="how"><div class="wrap">
+<h2 class="rv">Ordering takes minutes, not days.</h2>
+<p class="lead rv">No queues, no middlemen. Tell us what you need and we handle the rest.</p>
+<div class="steps">
+<div class="step sl"><b>01</b><h3>Tell us what you need</h3><p>Message us on WhatsApp or call with your product and quantity.</p></div>
+<div class="step sl"><b>02</b><h3>Get your price</h3><p>Receive a clear, competitive quote straight from our factory-sourced stock.</p></div>
+<div class="step sl"><b>03</b><h3>We deliver</h3><p>Doorstep delivery to every county, with same-day dispatch in Nairobi.</p></div>
+</div></div></section>
+
+<section id="about" style="background:#fff"><div class="wrap">
+<div class="split">
+<img data-i="24" alt="Devki Steel yard" class="sl">
+<div class="rv"><h2>Kenya’s reliable partner for steel and construction supplies.</h2>
+<p class="lead">For over 15 years Devki Steel has supplied premium fencing materials, galvanized and gabion wires, gabions, nails and water tanks.</p>
+<a href="#" class="btn btn-y" data-wa="Hello Devki Steel team, I have a question.">Talk to our team</a></div>
+</div>
+<h2 class="rv" style="margin-top:80px">Built for builders. Trusted by Kenyans.</h2>
+<div class="quotes">
+<div class="q rv"><div class="st">★★★★★</div><p>“Best fencing materials in Kenya. Great customer service and the delivery was on time.”</p><b>James Mwangi</b></div>
+<div class="q rv"><div class="st">★★★★★</div><p>“Ordered water tanks and received them the next day. Genuine Kentank, exactly as advertised.”</p><b>Verified customer</b></div>
+</div>
+<div class="q rv" style="margin-top:22px;background:var(--yellow)"><h3>Refer a friend</h3><p style="font-size:16px">Know someone building or fencing? Share Devki Steel with them in one tap.</p><button class="btn" style="background:var(--ink);color:#fff" id="refer">Share on WhatsApp</button></div>
+</div></section>
+
+<section><div class="wrap">
+<h2 class="rv">Our work across Kenya.</h2>
+<p class="lead rv">Swipe through recent deliveries and installations.</p>
+<div class="gal" id="gal"></div>
+</div></section>
+
+<section class="dark" style="text-align:center"><div class="wrap">
+<h2 class="rv">Ready to build something solid?</h2>
+<p class="lead rv" style="margin:0 auto 28px">Get a quote for fencing, wire, gabions or water tanks in minutes.</p>
+<a href="#" class="btn btn-wa" data-wa="Hello Devki Steel, I'd like a quote.">Get a quote on WhatsApp</a>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+<div class="info rv"><h2>Let’s build something solid together.</h2>
+<p class="lead">Quotes, bulk orders or technical advice on any product — our team is ready to help.</p>
+<dl><dt>Call</dt><dd><a href="tel:+254738409866">0738 409 866</a></dd>
+<dt>WhatsApp</dt><dd><a href="#" data-wa="Hello Devki Steel">0738 409 866</a></dd>
+<dt>Location</dt><dd>Nakuru, Kenya</dd>
+<dt>Hours</dt><dd>Mon – Sat, 7:00 AM – 7:00 PM</dd></dl></div>
+<div class="rv"><iframe title="Map of Nakuru" loading="lazy" src="https://maps.google.com/maps?q=Nakuru%20Kenya&z=13&output=embed"></iframe>
+<form class="form" id="cform"><input required id="fn" placeholder="Full name"><input required id="fp" type="tel" placeholder="Phone"><input id="fe" type="email" placeholder="Email"><textarea id="fm" rows="4" placeholder="What do you need?"></textarea><button class="btn btn-wa" style="width:100%;justify-content:center">Send on WhatsApp</button></form></div>
+</div></section>
+
+<footer><div class="wrap">© <span id="yr"></span> Devki Steel · Nakuru, Kenya</div></footer>
+
+<div class="chat" id="chat"><header>Devki assistant</header><div class="msgs" id="msgs"></div>
+<form id="chatf"><input id="chatin" placeholder="Ask about tanks, prices, delivery…" autocomplete="off"><button>Send</button></form></div>
+<div class="fab"><button id="chatbtn" style="background:var(--yellow)" aria-label="Open assistant">💬</button><a href="#" data-wa="Hello Devki Steel" style="background:#25D366;color:#fff" aria-label="WhatsApp">✆</a></div>
+
+<script>
+/* 1) PASTE YOUR DIRECT IMAGE LINKS HERE.
+   On each ibb.co page: right-click the photo > "Copy image address" (starts with https://i.ibb.co/...). */
+const IMG={
+1:"https://ibb.co/zVMpBtXX",2:"https://ibb.co/nNtffJFc",3:"https://ibb.co/gLP94tK1",4:"https://ibb.co/8Zw2rKk",
+5:"https://ibb.co/7NnfH7cD",6:"https://ibb.co/zV9BGYRL",7:"https://ibb.co/0fS10FtT",8:"https://ibb.co/DHSjf4CB",
+9:"https://ibb.co/b5Z7wBzr",10:"https://ibb.co/?nqLMJmZw",11:"https://ibb.co/93hkgFYd",12:"https://ibb.co/H8sq8wp",
+13:"https://ibb.co/4RYJ1fX3",14:"https://ibb.co/0RPj8NbG",15:"https://ibb.co/KxhN2NMv",16:"https://ibb.co/CpZcLPqd",
+17:"https://ibb.co/8nKq5Vs6",18:"https://ibb.co/KVZhf4qf",19:"https://ibb.co/RGpNR5qn",20:"https://ibb.co/9k0CnS5B",
+21:"https://ibb.co/bMWpTgmB",22:"https://ibb.co/4RvD844m",23:"https://ibb.co/CpZcLPqd",24:"https://ibb.co/JRs5pKYr",
+25:"https://ibb.co/dwrXHdRg",26:"https://ibb.co/dwrXHdRg",27:"https://ibb.co/sp1G7M8j",28:"https://ibb.co/8nKCysdv",
+29:"https://ibb.co/MzGYKPN",30:"https://ibb.co/MybCcnfk"};
+const PHONE="254738409866";
+const wa=t=>`https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
+const img=(n,alt)=>`<img src="${IMG[n]}" alt="${alt}" loading="lazy" onerror="this.style.opacity=0">`;
+
+const P=[[3,"Fencing","Chain link","Galvanized and PVC-coated, built for long-lasting boundaries."],
+[4,"Fencing","Barbed wire","Heavy-duty rolls for farms and perimeters."],
+[5,"Security","Razor wire","Concertina coils that deter intruders on walls and gates."],
+[6,"Fencing","Welded mesh","Rigid, tidy fencing in a range of gauges."],
+[7,"Agriculture","Chicken wire","Flexible hexagonal mesh for poultry and gardens."],
+[8,"Wire","Galvanized wire","Rust-resistant binding and fencing wire."],
+[9,"Construction","Gabion boxes","Retaining walls and erosion control that last."],
+[10,"Construction","Nails","Assorted sizes for every carpentry and building job."],
+[11,"Security","Electric fence wire","Reliable perimeter protection for homes and farms."]];
+const T=[[12,1000,4500],[14,2000,10500],[15,3000,14500],[16,4000,18500],[17,5000,24500],[18,6000,27500],[19,8000,32500],[20,10000,45500],[21,16000,98500],[22,20000,147500],[23,24000,192500]];
+const ks=n=>"Ksh "+n.toLocaleString();
+
+const pg=document.getElementById("pgrid");
+function drawP(f){pg.innerHTML=P.filter(p=>f=="All"||p[1]==f).map(p=>`<div class="card rv in"><div class="ph">${img(p[0],p[2])}</div><div class="body"><span class="cat">${p[1]}</span><h3>${p[2]}</h3><p>${p[3]}</p><span class="cat">Ask for price</span><a class="btn btn-y" target="_blank" href="${wa("Hello, I'd like the price of "+p[2]+".")}">Get price</a></div></div>`).join("")}
+document.getElementById("filters").innerHTML=["All","Fencing","Security","Agriculture","Wire","Construction"].map((c,i)=>`<button class="${i?"":"on"}">${c}</button>`).join("");
+document.querySelectorAll("#filters button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#filters button").forEach(x=>x.classList.remove("on"));b.classList.add("on");drawP(b.textContent)});
+drawP("All");
+document.getElementById("tgrid").innerHTML=T.map(t=>`<div class="card rv"><div class="ph">${img(t[0],t[1]+" litre tank")}</div><div class="body"><span class="cat">Kentank offer</span><h3>${t[1].toLocaleString()} litres</h3><div class="price">${ks(t[2])}</div><a class="btn btn-wa" target="_blank" href="${wa(`Hello, I'd like to order the ${t[1]} litre tank (${ks(t[2])}).`)}">Order on WhatsApp</a></div></div>`).join("");
+document.getElementById("gal").innerHTML=[25,26,27,28,29,30].map(n=>img(n,"Devki Steel project")).join("");
+document.querySelectorAll("[data-i]").forEach(e=>{e.src=IMG[e.dataset.i];e.onerror=()=>e.style.opacity=0});
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=wa(a.dataset.wa);a.target="_blank"});
+const items=["Nails","Kentank","TopTank","Roto Tank","Barbed wire","Simba Cement","Chain link","Gabions"];
+document.getElementById("marq").innerHTML=[...items,...items].map(i=>`<span>✚ ${i}</span>`).join("");
+document.getElementById("yr").textContent=new Date().getFullYear();
+
+/* hero slideshow */
+const sl=document.getElementById("slides");sl.innerHTML=[1,25,13,27].map((n,i)=>`<img src="${IMG[n]}" alt="" class="${i?"":"on"}">`).join("");
+let si=0;setInterval(()=>{const a=sl.children;a[si].classList.remove("on");si=(si+1)%a.length;a[si].classList.add("on")},5000);
+/* gallery auto-slide */
+const gal=document.getElementById("gal");setInterval(()=>{gal.scrollLeft+gal.clientWidth>=gal.scrollWidth-5?gal.scrollTo({left:0,behavior:"smooth"}):gal.scrollBy({left:300,behavior:"smooth"})},3500);
+
+/* scroll reveal + counters + nav */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".rv,.sl").forEach(e=>io.observe(e));
+document.querySelectorAll("[data-n]").forEach(el=>{const n=+el.dataset.n,s=el.dataset.s||"+";let c=0;const st=Math.ceil(n/60);const t=setInterval(()=>{c=Math.min(n,c+st);el.textContent=(c>=1000?Math.round(c/1000)+"K":c)+(c==n?s:"");if(c==n)clearInterval(t)},25)});
+addEventListener("scroll",()=>document.getElementById("nav").classList.toggle("solid",scrollY>40));
+
+/* smart tools */
+function tank(){const l=(+ppl.value||1)*50*(+days.value||1);const t=T.find(x=>x[1]>=l)||T[T.length-1];
+tankOut.innerHTML=`About <b>${l.toLocaleString()} L</b> needed (50 L per person a day). Best fit: <b>${t[1].toLocaleString()} L tank – ${ks(t[2])}</b>. <a style="text-decoration:underline" target="_blank" href="${wa(`Hello, I'd like the ${t[1]} litre tank.`)}">Order it</a>`}
+function fence(){const r=Math.ceil((+per.value||0)/ +ftype.value);const posts=Math.ceil((+per.value||0)/3);
+fenceOut.innerHTML=`You need about <b>${r} roll${r==1?"":"s"}</b> and <b>${posts} posts</b> (one every 3 m). <a style="text-decoration:underline" target="_blank" href="${wa(`Hello, I need ${r} rolls of ${ftype.selectedOptions[0].text} for a ${per.value} m perimeter.`)}">Get a price</a>`}
+[ppl,days].forEach(i=>i.oninput=tank);[per,ftype].forEach(i=>i.oninput=fence);tank();fence();
+
+/* assistant */
+const msgs=document.getElementById("msgs");
+const say=(t,c)=>{msgs.insertAdjacentHTML("beforeend",`<div class="m ${c}">${t}</div>`);msgs.scrollTop=1e6};
+const R=[[/tank|litre|liter|water/,()=>"Our tanks run from 1,000 L ("+ks(4500)+") to 24,000 L ("+ks(192500)+"). Try the tank size finder above to pick a size."],
+[/cement|simba/,()=>"Simba Cement is on offer at Ksh 550 (was Ksh 680). Prices change daily, so tap WhatsApp for today’s rate."],
+[/deliver|transport|nairobi|county/,()=>"We deliver to every county, free within Nairobi, with same-day dispatch."],
+[/fenc|chain|barb|razor|mesh|wire|electric/,()=>"We stock chain link, barbed, razor, welded mesh, galvanized and electric fence wire. Use the fence estimator to count rolls."],
+[/gabion|nail/,()=>"Gabion boxes and nails in all sizes are in stock. Ask us on WhatsApp for a price."],
+[/where|location|nakuru|hour|open/,()=>"We’re in Nakuru, open Monday to Saturday, 7 AM to 7 PM."],
+[/price|cost|how much|quote/,()=>"Tank prices are listed on the page. For other items, send your product and quantity on WhatsApp for a quote."],
+[/hi|hello|habari|jambo/,()=>"Habari! Ask me about tanks, fencing, cement or delivery."]];
+say("Habari! I’m the Devki assistant. Ask me about tanks, fencing, cement or delivery.","bot");
+chatbtn.onclick=()=>chat.classList.toggle("open");
+chatf.onsubmit=e=>{e.preventDefault();const q=chatin.value.trim();if(!q)return;say(q.replace(/</g,"&lt;"),"me");chatin.value="";
+const r=R.find(x=>x[0].test(q.toLowerCase()));setTimeout(()=>say(r?r[1]():`Our team can answer that. <a style="text-decoration:underline" target="_blank" href="${wa(q)}">Ask on WhatsApp</a>`,"bot"),400)};
+
+/* contact form + referral */
+cform.onsubmit=e=>{e.preventDefault();open(wa(`Name: ${fn.value}\nPhone: ${fp.value}\nEmail: ${fe.value}\n${fm.value}`),"_blank")};
+refer.onclick=()=>open("https://wa.me/?text="+encodeURIComponent("I buy my fencing, cement and water tanks from Devki Steel. Genuine products, good prices: "+location.href),"_blank");
+</script>
+</body>
+</html>
